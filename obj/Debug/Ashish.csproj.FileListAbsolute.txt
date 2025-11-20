@@ -1,0 +1,8 @@
+C:\Users\HP\source\repos\Ashish\Ashish\bin\Debug\Ashish.exe.config
+C:\Users\HP\source\repos\Ashish\Ashish\bin\Debug\Ashish.exe
+C:\Users\HP\source\repos\Ashish\Ashish\bin\Debug\Ashish.pdb
+C:\Users\HP\source\repos\Ashish\Ashish\obj\Debug\Ashish.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Ashish\Ashish\obj\Debug\Ashish.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Ashish\Ashish\obj\Debug\Ashish.exe
+C:\Users\HP\source\repos\Ashish\Ashish\obj\Debug\Ashish.pdb
+C:\Users\HP\source\repos\Ashish\Ashish\obj\Debug\Ashish.exe.config
